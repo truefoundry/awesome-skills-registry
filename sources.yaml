@@ -287,6 +287,9 @@ sources:
 
   # Multiple root-level dirs with no common parent
   - url: https://github.com/phuryn/pm-skills
+
+  # Community skill — football predictions
+  - url: https://github.com/lewis-v/footalytics-skill
     skills_paths:
       - pm-data-analytics/
       - pm-execution/
