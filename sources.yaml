@@ -5,6 +5,10 @@ sources:
     is_official: true
 
   # --- Official / high-signal vendor skills ---
+  - url: https://github.com/moonlitnayeem/fairvalid-ai
+    skills_path: skills/
+    is_official: true
+
   - url: https://github.com/vercel-labs/agent-skills
     skills_path: skills/
     is_official: true
