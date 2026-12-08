@@ -73,6 +73,7 @@ sources:
   - url: https://github.com/zechenzhangAGI/AI-research-SKILLs
   - url: https://github.com/zscole/model-hierarchy-skill
   - url: https://github.com/zw008/VMware-AIops
+  - url: https://github.com/shahidiamshahid94/tanglish-chat
 
   # Multi-skill repos (SKILL.md files in skills/ subdirectory)
   - url: https://github.com/alinaqi/maggy
