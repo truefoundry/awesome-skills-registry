@@ -303,3 +303,5 @@ sources:
   # - url: https://github.com/VoltAgent/awesome-agent-skills
   # - url: https://github.com/VoltAgent/awesome-codex-subagents
   # - url: https://github.com/heilcheng/awesome-agent-skills
+- url: https://github.com/traxy-ai/traxy-plugin
+  skills_path: skills/
